@@ -3,16 +3,16 @@
 Работайте с AI в реальном времени прямо из браузера. Без тяжёлых IDE и сложной настройки окружения.
 
 ---
-## ✨ Возможности
+## Возможности
 
-### 🤖 AI Live Interaction
+### AI Live Interaction
 - Подключение к Google Gemini Live API.
 - Голосовое взаимодействие с AI в реальном времени.
 - Распознавание входящей речи и транскрипция ответов.
 - Настраиваемые системные инструкции.
 - Выбор модели и голоса.
 
-### 💻 Project Workspace
+### Project Workspace
 - Отдельные проекты и обычные чаты.
 - Уникальные UUID для чатов и проектов.
 - Подключение локальных директорий.
@@ -20,20 +20,20 @@
 - Чтение и редактирование файлов.
 - Контекст проекта через `PROJECT.md`.
 
-### ⚡ Terminal Integration
+### Terminal Integration
 - Выполнение команд непосредственно в рабочей директории проекта.
 - Потоковый вывод результатов команд.
 - Возможность остановить выполняющуюся команду.
 - Отображение ошибок и результатов выполнения.
 
-### 🌐 Browser Integration
+### Browser Integration
 - Поиск информации в интернете.
 - Открытие веб-страниц.
 - Чтение содержимого страниц.
 - Взаимодействие со ссылками.
 - Поддержка HTTP и SOCKS5 прокси.
 
-### 🎨 Interface
+### Interface
 - Тёмный минималистичный интерфейс.
 - Работа через браузер.
 - Разделение проектов и чатов.
@@ -41,7 +41,7 @@
 - Поддержка Markdown и подсветки кода.
 
 ---
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -55,7 +55,7 @@
 | Requests | HTTP and proxy requests |
 
 ---
-## 🚀 Installation
+## Installation
 
 ### Requirements
 
@@ -109,9 +109,10 @@ http://localhost:8000
 ```
 
 ---
-## 🔑 API Configuration
+## API Configuration
 
 **[EN]**
+
 UnChatting currently uses Google Gemini Live API.
 
 1. Obtain an API key from [Google AI Studio](https://aistudio.google.com/apikey).
@@ -123,6 +124,7 @@ UnChatting currently uses Google Gemini Live API.
 **Important:** API keys are confidential. Never publish them in your repository or share them publicly.
 
 **[RU]**
+
 UnChatting использует Google Gemini Live Апи ключи
 
 1. Получите Апи ключ от сюда [Google AI Studio](https://aistudio.google.com/apikey).
@@ -130,6 +132,8 @@ UnChatting использует Google Gemini Live Апи ключи
 3. В настройках введите свой полученный Апи ключ.
 4. Укажите поддерживаемую Live модель (Пример: gemini-4-live).
 5. Начните Live сессию.
+
+**Важно:** Ключи API являются конфиденциальными. Никогда не публикуйте их в своём репозитории и не делитесь ими публично.
 
 ---
 ## 📁 Project Structure
