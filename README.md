@@ -151,7 +151,7 @@ UnChatting-LIVE-IDE/
 │   └── Local Python backend
 │
 ├── browser.py
-│   └── Browser automation
+│   └── AI Internet access browser
 │
 ├── Start_UnChatting.bat
 │   └── Windows launcher
