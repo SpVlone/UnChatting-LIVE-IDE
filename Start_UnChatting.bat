@@ -4,7 +4,7 @@ echo =======================================
 echo 	    ✦ UnChatting
 echo =======================================
 echo                v0.36
-echo      created by: UnChatting Team
+echo          created by: SpVlone
 echo.
 
 echo [+] Запускается сервер...
