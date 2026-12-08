@@ -110,16 +110,26 @@ http://localhost:8000
 
 ---
 ## 🔑 API Configuration
+
+**[EN]**
 UnChatting currently uses Google Gemini Live API.
 
 1. Obtain an API key from [Google AI Studio](https://aistudio.google.com/apikey).
 2. Launch UnChatting.
-3. Open settings.
-4. Enter your API Key.
-5. Specify the supported Live model ID.
-6. Start your Live session.
-7. 
+3. In the settings, enter your received API key.
+4. Specify the supported Live model ID (Example: gemini-4-live).
+5. Start your Live session.
+
 **Important:** API keys are confidential. Never publish them in your repository or share them publicly.
+
+**[RU]**
+UnChatting использует Google Gemini Live Апи ключи
+
+1. Получите Апи ключ от сюда [Google AI Studio](https://aistudio.google.com/apikey).
+2. Запустите UnChatting.
+3. В настройках введите свой полученный Апи ключ.
+4. Укажите поддерживаемую Live модель (Пример: gemini-4-live).
+5. Начните Live сессию.
 
 ---
 ## 📁 Project Structure
