@@ -230,8 +230,8 @@ def browser_action(action, data):
                 **launch_options
             )
 
-            print("[LunoX Browser] Proxy:", proxy)
-            print("[LunoX Browser] Launch options:", launch_options)
+            print("[Browser] Proxy:", proxy)
+            print("[Browser] Launch options:", launch_options)
 
             try:
                 page = browser.new_page()
